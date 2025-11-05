@@ -1,0 +1,6 @@
+x = 0
+y = input("Enter a number: ")
+z = int(y)
+while x < 10:
+    x+=1
+    print(z,'x',x,'=',z*x)
