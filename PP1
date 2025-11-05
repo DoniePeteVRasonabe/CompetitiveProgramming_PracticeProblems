@@ -1,0 +1,6 @@
+x = 0
+y = input("Enter a number: ")
+y=int(y)
+for i in range(y+1):
+  x = x + i
+print("The sum from 1 to",i,"is",x)
